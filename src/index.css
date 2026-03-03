@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{
+      font-family: "Roboto", sans-serif;
+      background-color: whitesmoke;
+}
+:root{
+      --t : all .4s linear;
+      --t-d : .4s;
+      --f-w : bold;
+      --f-w-s: 400;
+      --t-t: capitalize;
+      --yellow : oklch(90.5% 0.182 98.111);
+      --stone: oklch(14.7% 0.004 49.25);
+      --rose:oklch(58.6% 0.253 17.585);
+      --white: rgb(249, 249, 249);
+      --gray: oklch(70.7% 0.022 261.325);
+}
+/* font-group */
+.font-group{
+      font-size: 1.3rem;
+      font-weight: var(--f-w);
+      text-transform: var(--t-t);
+      color: var(--stone);
+}
+/* span-group */
+.span-group{font-size: 1rem;
+      font-weight: var(--f-w);
+      text-transform: var(--t-t);
+      color: var(--stone);
+}
+/* font-title */
+.font-title{
+      font-size: 1.5rem;
+      font-weight: var(--f-w);
+      text-transform: var(--t-t);
+      color: var(--stone);
+}
+/* font-text */
+.font-text{
+      font-size: 1.2rem;
+      font-weight: var(--f-w);
+      text-transform: var(--t-t);
+      color: var(--stone);
+      transition: var(--t);
+}
+.font-text:hover{
+      color: var(--yellow);
+      transition-duration: var(--t-d);
+      opacity: 0.7;
+}
+/* font-desc */
+.font-desc{
+      font-size: 0.9rem;
+      font-weight: var(--f-w);
+      color: var(--gray);
+}
+/* signUp */
+.signUp{
+      width: 140px;
+      display: block;
+      padding: 5px 25px;
+      border: 1px solid var(--yellow);
+      outline: none;
+      border-radius: 13px;
+      transition: var(--t);
+      text-transform: var(--t-t);
+      text-align: center;
+      margin-bottom: 20px;
+      margin-top: 20px;
+      font-size: 1.2rem;
+      font-weight: var(--f-w-s);
+}
+.signUp:hover{
+      background-color:var(--yellow);
+      transition-duration: var(--t-d);
+      border: 1px solid var(--yellow);
+}
+.price{font-size: 1rem;
+      font-weight: var(--f-w);
+      text-transform: var(--t-t);
+      color: var(--rose);
+}
+/* hero */
+.hero{
+      animation: hero 0.7s infinite linear;
+}
+@keyframes hero{
+      from{
+            transform: rotate(0deg);
+      }
+      to{
+            transform: rotate(360deg);
+      }
+}
+.font-hero{
+      font-size: 2.9rem;
+      font-weight: var(--f-w);
+      text-transform: var(--t-t);
+      color: var(--white);
+}
+/* signUp */
+.btn{
+      width: 170px;
+      display: block;
+      padding: 5px 25px;
+      border: 1px solid var(--yellow);
+      outline: none;
+      border-radius: 13px;
+      transition: var(--t);
+      text-transform: var(--t-t);
+      text-align: center;
+      margin-bottom: 20px;
+      margin-top: 20px;
+      font-size: 1.2rem;
+      font-weight: var(--f-w-s);
+      color: var(--white);
+}
+.btn:hover{
+      background-color:var(--yellow);
+      transition-duration: var(--t-d);
+      opacity: 0.7;
+      border: 1px solid var(--yellow);
+      color: var(--stone);
+}
+.order{
+      width: 150px;
+      display: block;
+      padding: 5px 25px;
+      border: 1px solid var(--yellow);
+      outline: none;
+      border-radius: 13px;
+      transition: var(--t);
+      text-transform: var(--t-t);
+      text-align: center;
+      margin-bottom: 20px;
+      margin-top: 20px;
+      font-size: 1.2rem;
+      font-weight: var(--f-w-s);
+      color: var(--rose);
+}
+.order:hover{
+      background-color:var(--yellow);
+      transition-duration: var(--t-d);
+      opacity: 0.7;
+      border: 1px solid var(--yellow);
+      color: var(--stone);
+}
+/* shadow */
+.shadow:hover{
+      box-shadow: 7px 7px 7px rgb(102, 99, 99);
+}
+.slick-slide > div{
+      margin: 0px 10px;
+}
