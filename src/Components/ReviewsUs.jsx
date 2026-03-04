@@ -18,7 +18,7 @@ const ReviewsUs = () => {
     arrows: false,
     autoplay: true,
     autoplaySpeed: 0,
-    cssEase: "linear",
+    cssEase: "ease-in-out",
     pauseOnHover: false,
     pauseOnFocus: false,
     slidesToScroll: 1,
